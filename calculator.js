@@ -1,6 +1,3 @@
-function calculateSquare(num) {
-  return num ** 2;
+function calculateSquareRoot(num) {
+  return Math.sqrt(num);
 }
-
-console.log(calculateSquare(2));
-console.log(calculateSquare(9));
